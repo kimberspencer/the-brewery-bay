@@ -1,0 +1,2541 @@
+{
+  "source": {
+    "title": "Tampa Bay Brewery Listing 2025",
+    "publisher": "Creative Loafing Tampa Bay",
+    "url": "https://www.cltampa.com/food-drink/tampa-bay-brewery-listing-2025-19551681/",
+    "source_last_updated": "2025-02-27",
+    "retrieved": "2026-12-01"
+  },
+  "schema_version": 1,
+  "count": 100,
+  "breweries": [
+    {
+      "id": "3-daughters-brewing",
+      "name": "3 Daughters Brewing",
+      "locations": [
+        {
+          "address": "222 22nd St. S.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-495-6002",
+          "state": "FL"
+        }
+      ],
+      "website": "https://3dbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Also has an outpost on Clearwater Beach.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "3-keys-brewing",
+      "name": "3 Keys Brewing",
+      "locations": [
+        {
+          "address": "2505 Manatee Ave. E",
+          "city": "Bradenton",
+          "neighborhood": null,
+          "phone": "951-218-0396",
+          "state": "FL"
+        }
+      ],
+      "website": "https://3keysbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "7venth-sun-brewing",
+      "name": "7venth Sun Brewing",
+      "locations": [
+        {
+          "address": "1012 Broadway",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-733-3013",
+          "state": "FL"
+        }
+      ],
+      "website": "https://7venthsun.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "anecdote-brewing-co",
+      "name": "Anecdote Brewing Co.",
+      "locations": [
+        {
+          "address": "321 Gulf Blvd.",
+          "city": "Indian Rocks Beach",
+          "neighborhood": null,
+          "phone": null,
+          "state": "FL"
+        }
+      ],
+      "website": "https://anecdotebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "angry-chair-brewing",
+      "name": "Angry Chair Brewing",
+      "locations": [
+        {
+          "address": "6401 N. Florida Ave.",
+          "city": "Tampa",
+          "neighborhood": "Seminole Heights",
+          "phone": "813-238-1122",
+          "state": "FL"
+        }
+      ],
+      "website": "https://angrychairbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Open Tuesday–Sunday.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "arkane-aleworks",
+      "name": "Arkane Aleworks",
+      "locations": [
+        {
+          "address": "2480 E Bay Dr., #23",
+          "city": "Largo",
+          "neighborhood": null,
+          "phone": "727-270-7117",
+          "state": "FL"
+        }
+      ],
+      "website": "https://arkanebeer.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "barriehaus-beer-co",
+      "name": "Barriehaus Beer Co.",
+      "locations": [
+        {
+          "address": "1403 E 5th Ave.",
+          "city": "Tampa",
+          "neighborhood": "Ybor City",
+          "phone": "813-242-2739",
+          "state": "FL"
+        }
+      ],
+      "website": "https://barriehaus.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "bayboro-brewing-co",
+      "name": "Bayboro Brewing Co.",
+      "locations": [
+        {
+          "address": "2390 5th Ave. S",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-767-9666",
+          "state": "FL"
+        }
+      ],
+      "website": "https://bayborobrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "big-storm-brewing-co",
+      "name": "Big Storm Brewing Co.",
+      "locations": [
+        {
+          "address": "12707 49th St. N.",
+          "city": "Clearwater",
+          "neighborhood": null,
+          "phone": null,
+          "state": "FL"
+        }
+      ],
+      "website": "https://bigstormbrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Also has a Pasco Storm Room, a Clearwater outpost and a new Ybor City spot.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "big-top-brewing",
+      "name": "Big Top Brewing",
+      "locations": [
+        {
+          "address": "975 Cattlemen Rd.",
+          "city": "Sarasota",
+          "neighborhood": null,
+          "phone": "941-371-2939",
+          "state": "FL"
+        },
+        {
+          "address": "2507 Lakewood Ranch Blvd.",
+          "city": "Bradenton",
+          "neighborhood": null,
+          "phone": "941-708-2966",
+          "state": "FL"
+        }
+      ],
+      "website": "https://bigtopbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "bootleggers-brewing-co",
+      "name": "Bootleggers Brewing Co.",
+      "locations": [
+        {
+          "address": "10256 Causeway Blvd.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-643-9463",
+          "state": "FL"
+        }
+      ],
+      "website": "https://bootleggersbrewco.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "brew-hub",
+      "name": "Brew Hub",
+      "locations": [
+        {
+          "address": "3900 Frontage Rd. S.",
+          "city": "Lakeland",
+          "neighborhood": null,
+          "phone": "863-698-7600",
+          "state": "FL"
+        }
+      ],
+      "website": "https://brewhub.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "brew-life-brewing",
+      "name": "Brew Life Brewing",
+      "locations": [
+        {
+          "address": "5765 S. Beneva Rd.",
+          "city": "Sarasota",
+          "neighborhood": null,
+          "phone": "941-952-3831",
+          "state": "FL"
+        }
+      ],
+      "website": "https://brewlifebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "brighter-days-brew-co",
+      "name": "Brighter Days Brew Co.",
+      "locations": [
+        {
+          "address": "311 N Safford Ave.",
+          "city": "Tarpon Springs",
+          "neighborhood": null,
+          "phone": "727-940-2350",
+          "state": "FL"
+        }
+      ],
+      "website": null,
+      "facebook": "https://www.facebook.com/brighterdaysbrewco",
+      "email": null,
+      "description": null,
+      "notes": "Phone printed as 7272-940-2350 on the source; corrected to 727.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "bullfrog-creek-brewing-co",
+      "name": "Bullfrog Creek Brewing Co.",
+      "locations": [
+        {
+          "address": "3632 Lithia Pinecrest Rd.",
+          "city": "Valrico",
+          "neighborhood": null,
+          "phone": "813-703-8835",
+          "state": "FL"
+        }
+      ],
+      "website": "https://bullfrogcreekbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "cage-brewing",
+      "name": "Cage Brewing",
+      "locations": [
+        {
+          "address": "2001 1st Ave. S.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-201-4278",
+          "state": "FL"
+        }
+      ],
+      "website": "https://cagebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "caledonia-brewing",
+      "name": "Caledonia Brewing",
+      "locations": [
+        {
+          "address": "587 Main St.",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-351-5105",
+          "state": "FL"
+        }
+      ],
+      "website": "https://caledoniabrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "calusa-brewing",
+      "name": "Calusa Brewing",
+      "locations": [
+        {
+          "address": "5377 McIntosh Rd.",
+          "city": "Sarasota",
+          "neighborhood": null,
+          "phone": "941-552-8846",
+          "state": "FL"
+        }
+      ],
+      "website": "https://calusabrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Open Tuesday–Sunday.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "channelside-brewing-co",
+      "name": "Channelside Brewing Co.",
+      "locations": [
+        {
+          "address": "802 N 12th St., Suite C",
+          "city": "Tampa",
+          "neighborhood": "Channelside",
+          "phone": "813-592-5700",
+          "state": "FL"
+        }
+      ],
+      "website": "https://channelsidebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Listed as a new addition to Channelside.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "cigar-city-brewing",
+      "name": "Cigar City Brewing",
+      "locations": [
+        {
+          "address": "3924 W. Spruce St.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-348-6363",
+          "state": "FL"
+        }
+      ],
+      "website": "https://cigarcitybrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Also has taprooms at Amalie Arena and Tampa International Airport.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "commerce-brewing",
+      "name": "Commerce Brewing",
+      "locations": [
+        {
+          "address": "521 Commerce Dr. S",
+          "city": "Largo",
+          "neighborhood": null,
+          "phone": "727-330-7011",
+          "state": "FL"
+        }
+      ],
+      "website": null,
+      "facebook": null,
+      "email": "commercebrewing@gmail.com",
+      "description": null,
+      "notes": "Listed as a newly opened taproom.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "common-dialect-beerworks",
+      "name": "Common Dialect Beerworks",
+      "locations": [
+        {
+          "address": "5023 N Florida Ave.",
+          "city": "Tampa",
+          "neighborhood": "Seminole Heights",
+          "phone": "813-443-6659",
+          "state": "FL"
+        }
+      ],
+      "website": "https://commondialectbeer.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "New family- and dog-friendly brewery.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "copp-winery-and-brewery",
+      "name": "Copp Winery & Brewery",
+      "locations": [
+        {
+          "address": "7855 W Gulf Lake Highway",
+          "city": "Crystal River",
+          "neighborhood": null,
+          "phone": "352-228-8103",
+          "state": "FL"
+        }
+      ],
+      "website": "https://coppbrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "coppertail-brewing-co",
+      "name": "Coppertail Brewing Co.",
+      "locations": [
+        {
+          "address": "2601 E. 2nd Ave.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-247-1500",
+          "state": "FL"
+        }
+      ],
+      "website": "https://coppertailbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "corporate-ladder-brewing-company",
+      "name": "Corporate Ladder Brewing Company",
+      "locations": [
+        {
+          "address": "4935 96th St. E",
+          "city": "Palmetto",
+          "neighborhood": null,
+          "phone": "941-479-4799",
+          "state": "FL"
+        }
+      ],
+      "website": "https://corporateladderbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "cotee-river-brewing",
+      "name": "Cotee River Brewing",
+      "locations": [
+        {
+          "address": "5760 Main St.",
+          "city": "New Port Richey",
+          "neighborhood": null,
+          "phone": "727-807-6806",
+          "state": "FL"
+        }
+      ],
+      "website": "https://coteeriverbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "craft-life-brewing",
+      "name": "Craft Life Brewing",
+      "locations": [
+        {
+          "address": "6810 Tower Dr",
+          "city": "Hudson",
+          "neighborhood": null,
+          "phone": "727-378-4530",
+          "state": "FL"
+        }
+      ],
+      "website": "https://craftlifebrewingcompany.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Originally in Land O' Lakes; now serves from a larger Hudson location.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "crooked-thumb-brewery",
+      "name": "Crooked Thumb Brewery",
+      "locations": [
+        {
+          "address": "555 10th Ave. S.",
+          "city": "Safety Harbor",
+          "neighborhood": null,
+          "phone": "727-724-5953",
+          "state": "FL"
+        }
+      ],
+      "website": "https://crookedthumbbrew.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "cueni-brewing-co",
+      "name": "Cueni Brewing Co.",
+      "locations": [
+        {
+          "address": "945 Huntley Ave.",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-266-4102",
+          "state": "FL"
+        }
+      ],
+      "website": "https://cuenibrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "cycle-brewing",
+      "name": "Cycle Brewing",
+      "locations": [
+        {
+          "address": "534 Central Ave.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-320-7954",
+          "state": "FL"
+        }
+      ],
+      "website": "https://cyclebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "A related CL story says Cycle is closing its downtown St. Pete taproom; the brewer will keep making beer. Verify before visiting.",
+      "status": "possibly_closed",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "dade-city-brew-house",
+      "name": "Dade City Brew House",
+      "locations": [
+        {
+          "address": "14323 7th St.",
+          "city": "Dade City",
+          "neighborhood": null,
+          "phone": "352-218-3122",
+          "state": "FL"
+        }
+      ],
+      "website": "https://dadecitybrewhouse.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "de-bine-brewing-co",
+      "name": "De Bine Brewing Co.",
+      "locations": [
+        {
+          "address": "933 Florida Ave.",
+          "city": "Palm Harbor",
+          "neighborhood": null,
+          "phone": "727-233-7964",
+          "state": "FL"
+        }
+      ],
+      "website": "https://debinebrewingco.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Newer addition to the North Pinellas scene.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "dented-keg-ale-works",
+      "name": "Dented Keg Ale Works",
+      "locations": [
+        {
+          "address": "5500 Main St.",
+          "city": "New Port Richey",
+          "neighborhood": null,
+          "phone": "727-232-2582",
+          "state": "FL"
+        }
+      ],
+      "website": "https://dentedkegaleworks.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "deviant-libation",
+      "name": "Deviant Libation",
+      "locations": [
+        {
+          "address": "3800 N Nebraska Ave.",
+          "city": "Tampa",
+          "neighborhood": "Ybor Heights",
+          "phone": "727-379-4677",
+          "state": "FL"
+        }
+      ],
+      "website": "https://deviantlibation.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Latest project from Tim Ogden. City not printed on the source; Tampa inferred from the Ybor Heights neighborhood.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "dissent-craft-brewing-co",
+      "name": "Dissent Craft Brewing Co.",
+      "locations": [
+        {
+          "address": "5518 Haines Rd. N.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-342-0255",
+          "state": "FL"
+        }
+      ],
+      "website": null,
+      "facebook": "https://www.facebook.com/dissentcraftbrewing",
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "dunedin-brewery",
+      "name": "Dunedin Brewery",
+      "locations": [
+        {
+          "address": "937 Douglas Ave.",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-736-0606",
+          "state": "FL"
+        }
+      ],
+      "website": "https://dunedinbrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "dunedin-house-of-beer",
+      "name": "Dunedin House of Beer",
+      "locations": [
+        {
+          "address": "927 Broadway",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-216-6318",
+          "state": "FL"
+        }
+      ],
+      "website": "https://dunedinhob.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "escape-brewing-co",
+      "name": "Escape Brewing Co.",
+      "locations": [
+        {
+          "address": "11495 Trinity Blvd.",
+          "city": "Trinity",
+          "neighborhood": null,
+          "phone": "727-807-6092",
+          "state": "FL"
+        }
+      ],
+      "website": "https://escapebrewingcompany.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Building out a new food hall.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "florida-avenue-brewing-co",
+      "name": "Florida Avenue Brewing Co.",
+      "locations": [
+        {
+          "address": "2029 Arrowgrass Dr.",
+          "city": "Wesley Chapel",
+          "neighborhood": null,
+          "phone": "813-452-6333",
+          "state": "FL"
+        },
+        {
+          "address": "4315 N Florida Ave.",
+          "city": "Tampa",
+          "neighborhood": "Seminole Heights",
+          "phone": "813-358-2927",
+          "state": "FL"
+        }
+      ],
+      "website": "https://floridaavebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Newly opened Seminole Heights location has a full food and cocktail menu.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "florida-brewery",
+      "name": "Florida Brewery",
+      "locations": [
+        {
+          "address": "202 Gandy Rd.",
+          "city": "Auburndale",
+          "neighborhood": null,
+          "phone": "863-965-1825",
+          "state": "FL"
+        }
+      ],
+      "website": "https://floridabrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "front-page-brewing-co",
+      "name": "Front Page Brewing Co.",
+      "locations": [
+        {
+          "address": "190 S Florida Ave.",
+          "city": "Bartow",
+          "neighborhood": null,
+          "phone": "863-537-7249",
+          "state": "FL"
+        }
+      ],
+      "website": "https://frontpagebrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "golden-isles-brewing-co",
+      "name": "Golden Isles Brewing Co.",
+      "locations": [
+        {
+          "address": "3000 Dr. M.L.K. Jr. St. N",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-502-9446",
+          "state": "FL"
+        }
+      ],
+      "website": "https://staygoldenstpete.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "New, kid-friendly neighborhood brewery.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "good-liquid-brewing-co",
+      "name": "Good Liquid Brewing Co.",
+      "locations": [
+        {
+          "address": "1570 Lakefront Dr.",
+          "city": "Sarasota",
+          "neighborhood": null,
+          "phone": "941-770-4282",
+          "state": "FL"
+        }
+      ],
+      "website": "https://thegoodliquidbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "grand-central-brewhouse",
+      "name": "Grand Central Brewhouse",
+      "locations": [
+        {
+          "address": "2340 Central Ave.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-202-6071",
+          "state": "FL"
+        }
+      ],
+      "website": "https://grandcentralbrew.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "green-bench-brewing-company",
+      "name": "Green Bench Brewing Company",
+      "locations": [
+        {
+          "address": "1133 Baum Ave. N.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-800-9836",
+          "state": "FL"
+        }
+      ],
+      "website": "https://greenbenchbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "grindhaus-brew-lab",
+      "name": "Grindhaus Brew Lab",
+      "locations": [
+        {
+          "address": "1650 N. Hercules Ave. #1",
+          "city": "Clearwater",
+          "neighborhood": null,
+          "phone": "727-240-0804",
+          "state": "FL"
+        }
+      ],
+      "website": "https://grindhausbrewlab.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "gulfport-brewery-eatery",
+      "name": "Gulfport Brewery + Eatery",
+      "locations": [
+        {
+          "address": "3007 Beach Blvd.",
+          "city": "Gulfport",
+          "neighborhood": null,
+          "phone": "727-954-4109",
+          "state": "FL"
+        }
+      ],
+      "website": "https://gulfport-brewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "hidden-springs-ale-works",
+      "name": "Hidden Springs Ale Works",
+      "locations": [
+        {
+          "address": "1631 N. Franklin St.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-226-2739",
+          "state": "FL"
+        }
+      ],
+      "website": "https://hiddenspringsaleworks.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "hob-brewing-co",
+      "name": "HOB Brewing Co.",
+      "locations": [
+        {
+          "address": "931 Huntley Ave.",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-474-5584",
+          "state": "FL"
+        }
+      ],
+      "website": "https://hob.beer",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "if-i-brewed-the-world",
+      "name": "If I Brewed the World",
+      "locations": [
+        {
+          "address": "2200 1st Ave. S.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-201-4484",
+          "state": "FL"
+        }
+      ],
+      "website": "https://ifibrewedtheworld.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "in-the-loop-brewing",
+      "name": "In the Loop Brewing",
+      "locations": [
+        {
+          "address": "3338 Land O' Lakes Blvd.",
+          "city": "Land O' Lakes",
+          "neighborhood": null,
+          "phone": "813-997-9189",
+          "state": "FL"
+        }
+      ],
+      "website": "https://intheloopbrewingcompany.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "infusion-brewing-co",
+      "name": "Infusion Brewing Co.",
+      "locations": [
+        {
+          "address": "6345 Grand Blvd.",
+          "city": "New Port Richey",
+          "neighborhood": null,
+          "phone": "727-484-4757",
+          "state": "FL"
+        }
+      ],
+      "website": "https://infusionbrewingcompany.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Phone printed as 7272-484-4757 on the source; corrected to 727.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "juicy-brewing-co",
+      "name": "Juicy Brewing Co.",
+      "locations": [
+        {
+          "address": "1745 1st Ave. S.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": null,
+          "state": "FL"
+        }
+      ],
+      "website": null,
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Virginia brewing company known for fruity sours and IPAs.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "keel-farms-agrarian-ale-cider",
+      "name": "Keel Farms Agrarian Ale + Cider",
+      "locations": [
+        {
+          "address": "5210 W. Thonotosassa Rd.",
+          "city": "Plant City",
+          "neighborhood": null,
+          "phone": "813-752-9100",
+          "state": "FL"
+        }
+      ],
+      "website": "https://keelandcurleywinery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "late-start-brewing",
+      "name": "Late Start Brewing",
+      "locations": [
+        {
+          "address": "1018 E Cass St.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": null,
+          "state": "FL"
+        }
+      ],
+      "website": "https://latestartbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Formerly inside the Pour House; building a new downtown Tampa location.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "leaven-brewing",
+      "name": "Leaven Brewing",
+      "locations": [
+        {
+          "address": "11238 Boyette Rd.",
+          "city": "Riverview",
+          "neighborhood": null,
+          "phone": "813-677-7023",
+          "state": "FL"
+        }
+      ],
+      "website": "https://leavenbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "liquid-garage-co",
+      "name": "Liquid Garage Co.",
+      "locations": [
+        {
+          "address": "1306 Seven Springs Blvd.",
+          "city": "New Port Richey",
+          "neighborhood": null,
+          "phone": "727-645-5885",
+          "state": "FL"
+        }
+      ],
+      "website": "https://theliquidgarage.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "mad-beach-craft-brewing",
+      "name": "Mad Beach Craft Brewing",
+      "locations": [
+        {
+          "address": "12945 Village Blvd.",
+          "city": "Madeira Beach",
+          "neighborhood": null,
+          "phone": "727-362-0008",
+          "state": "FL"
+        }
+      ],
+      "website": "https://madbeachbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "magnanimous-brewing",
+      "name": "Magnanimous Brewing",
+      "locations": [
+        {
+          "address": "1420 Florida Ave.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-415-3671",
+          "state": "FL"
+        }
+      ],
+      "website": "https://magnanimousbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Also runs a Seminole Heights taproom.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "marker-48-brewing",
+      "name": "Marker 48 Brewing",
+      "locations": [
+        {
+          "address": "12147 Cortez Blvd.",
+          "city": "Spring Hill",
+          "neighborhood": null,
+          "phone": "352-606-2509",
+          "state": "FL"
+        }
+      ],
+      "website": "https://marker48.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "mastry-s-brewing-co",
+      "name": "Mastry's Brewing Co.",
+      "locations": [
+        {
+          "address": "7701 Blind Pass Rd.",
+          "city": "St. Pete Beach",
+          "neighborhood": null,
+          "phone": "727-202-8045",
+          "state": "FL"
+        }
+      ],
+      "website": "https://mastrysbrewingco.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "motorworks-brewing",
+      "name": "Motorworks Brewing",
+      "locations": [
+        {
+          "address": "1014 9th St. W",
+          "city": "Bradenton",
+          "neighborhood": null,
+          "phone": "941-567-6218",
+          "state": "FL"
+        },
+        {
+          "address": "707 Harbour Post Dr.",
+          "city": "Tampa",
+          "neighborhood": "Harbour Island",
+          "phone": null,
+          "state": "FL"
+        }
+      ],
+      "website": "https://motorworksbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Expanded to Harbour Island in Tampa in 2025.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "mr-dunderbak-s",
+      "name": "Mr. Dunderbak's",
+      "locations": [
+        {
+          "address": "14929 Bruce B. Downs Blvd.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-977-4104",
+          "state": "FL"
+        }
+      ],
+      "website": "https://dunderbaks.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "ology-brewing-co",
+      "name": "Ology Brewing Co.",
+      "locations": [
+        {
+          "address": "6401 N Florida Ave.",
+          "city": "Tampa",
+          "neighborhood": "Seminole Heights",
+          "phone": "850-296-2809",
+          "state": "FL"
+        }
+      ],
+      "website": "https://ologybrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "First Tampa location (opened 2023); Tallahassee-based brewery.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "outcast-brewing-company",
+      "name": "Outcast Brewing Company",
+      "locations": [
+        {
+          "address": "1776 11th Ave. N.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-258-7176",
+          "state": "FL"
+        }
+      ],
+      "website": "https://outcastbrewingcompany.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "overflow-brewing-co",
+      "name": "Overflow Brewing Co.",
+      "locations": [
+        {
+          "address": "770 1st Ave. N.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-914-0665",
+          "state": "FL"
+        }
+      ],
+      "website": "https://overflowbrewing.co",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "ozona-brewing-company",
+      "name": "Ozona Brewing Company",
+      "locations": [
+        {
+          "address": "315 Orange St.",
+          "city": "Palm Harbor",
+          "neighborhood": null,
+          "phone": "920-392-9390",
+          "state": "FL"
+        }
+      ],
+      "website": "https://ozonabrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "pee-pa-s-garage-craft-brewery",
+      "name": "Pee-Pa's Garage Craft Brewery",
+      "locations": [
+        {
+          "address": "6340 49th St. N",
+          "city": "Pinellas Park",
+          "neighborhood": null,
+          "phone": "727-526-2300",
+          "state": "FL"
+        }
+      ],
+      "website": "https://peepasgaragecraftbrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "New brewery.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "pepper-brewing",
+      "name": "Pepper Brewing",
+      "locations": [
+        {
+          "address": "9366 Oakhurst Rd.",
+          "city": "Seminole",
+          "neighborhood": null,
+          "phone": "727-596-5766",
+          "state": "FL"
+        }
+      ],
+      "website": "https://angrypeppertaphouse.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "In-house label of the Angry Pepper Taphouse, available on a limited basis.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "pinellas-ale-works",
+      "name": "Pinellas Ale Works",
+      "locations": [
+        {
+          "address": "1962 1st Ave. S.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-235-0970",
+          "state": "FL"
+        }
+      ],
+      "website": "https://pawbeer.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "pour-house",
+      "name": "Pour House",
+      "locations": [
+        {
+          "address": "1208 E Kennedy Blvd. #112",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-402-2923",
+          "state": "FL"
+        }
+      ],
+      "website": "https://pourhousetampa.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "rapp-brewing-company",
+      "name": "Rapp Brewing Company",
+      "locations": [
+        {
+          "address": "10930 Endeavor Way",
+          "city": "Seminole",
+          "neighborhood": null,
+          "phone": "727-544-1752",
+          "state": "FL"
+        }
+      ],
+      "website": "https://rappbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "sea-dog-brewing-company",
+      "name": "Sea Dog Brewing Company",
+      "locations": [
+        {
+          "address": "9610 Gulf Blvd.",
+          "city": "Treasure Island",
+          "neighborhood": null,
+          "phone": "727-954-7805",
+          "state": "FL"
+        }
+      ],
+      "website": "https://seadogbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "sesh",
+      "name": "SESH",
+      "locations": [
+        {
+          "address": "2221 4th St. N",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-933-0266",
+          "state": "FL"
+        }
+      ],
+      "website": "https://seshstpete.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Newest concept from the Mad Beach Craft Brewing owners; also a restaurant.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "sky-puppy-brewing",
+      "name": "Sky Puppy Brewing",
+      "locations": [
+        {
+          "address": "1313 E. 8th Ave.",
+          "city": "Tampa",
+          "neighborhood": "Ybor City",
+          "phone": "813-302-9450",
+          "state": "FL"
+        }
+      ],
+      "website": "https://skypuppybrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "soggy-bottom-brewing",
+      "name": "Soggy Bottom Brewing",
+      "locations": [
+        {
+          "address": "660 Main St.",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-601-1698",
+          "state": "FL"
+        }
+      ],
+      "website": "https://soggybottombrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "southern-brewing-and-winemaking",
+      "name": "Southern Brewing & Winemaking",
+      "locations": [
+        {
+          "address": "4500 N. Nebraska Ave.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-238-7800",
+          "state": "FL"
+        }
+      ],
+      "website": "https://southernbrewingwinemaking.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "southern-lights-brewing-co",
+      "name": "Southern Lights Brewing Co.",
+      "locations": [
+        {
+          "address": "2075 Sunnydale Blvd.",
+          "city": "Clearwater",
+          "neighborhood": null,
+          "phone": "727-648-4314",
+          "state": "FL"
+        }
+      ],
+      "website": "https://southernlightsbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "sponge-city-brewing",
+      "name": "Sponge City Brewing",
+      "locations": [
+        {
+          "address": "501 S. Pinellas Ave.",
+          "city": "Tarpon Springs",
+          "neighborhood": null,
+          "phone": "727-937-8677",
+          "state": "FL"
+        }
+      ],
+      "website": "https://spongecitybrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Newly opened taproom.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "st-pete-brewing-company",
+      "name": "St. Pete Brewing Company",
+      "locations": [
+        {
+          "address": "544 1st Ave. N.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-692-8809",
+          "state": "FL"
+        }
+      ],
+      "website": "https://stpetebrewingcompany.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "stilt-house-brewery",
+      "name": "Stilt House Brewery",
+      "locations": [
+        {
+          "address": "625 U.S. Hwy Alt. 19",
+          "city": "Palm Harbor",
+          "neighborhood": null,
+          "phone": "727-270-7373",
+          "state": "FL"
+        }
+      ],
+      "website": "https://stilthousebrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "sun-king-brewery",
+      "name": "Sun King Brewery",
+      "locations": [
+        {
+          "address": "1215 Mango Ave.",
+          "city": "Sarasota",
+          "neighborhood": null,
+          "phone": "941-893-3940",
+          "state": "FL"
+        }
+      ],
+      "website": "https://sunkingbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "swan-brewing",
+      "name": "Swan Brewing",
+      "locations": [
+        {
+          "address": "115 W. Pine St.",
+          "city": "Lakeland",
+          "neighborhood": null,
+          "phone": "863-703-0472",
+          "state": "FL"
+        }
+      ],
+      "website": "https://swanbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "tap-this-bar-and-brewing-co",
+      "name": "Tap This! Bar and Brewing Co.",
+      "locations": [
+        {
+          "address": "10730 US-19",
+          "city": "Port Richey",
+          "neighborhood": null,
+          "phone": "727-378-4358",
+          "state": "FL"
+        }
+      ],
+      "website": "https://tapthisbar.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "tbbc",
+      "name": "TBBC",
+      "locations": [
+        {
+          "address": "1600 E. 8th Ave.",
+          "city": "Tampa",
+          "neighborhood": "Ybor City",
+          "phone": "813-247-1422",
+          "state": "FL"
+        },
+        {
+          "address": "13933 Monroe's Business Park",
+          "city": "Tampa",
+          "neighborhood": "Westchase",
+          "phone": null,
+          "state": "FL"
+        }
+      ],
+      "website": "https://tbbc.beer",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Formerly Tampa Bay Brewing Co. Phone on the source may apply to Ybor only.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "thirsty-buffalo-brewing-company",
+      "name": "Thirsty Buffalo Brewing Company",
+      "locations": [
+        {
+          "address": "16794 Focus Loop",
+          "city": "Land O' Lakes",
+          "neighborhood": null,
+          "phone": "813-475-5591",
+          "state": "FL"
+        }
+      ],
+      "website": "https://thirstybuffalobrew.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "New brewery at The Hub.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "three-bulls-tavern-and-brewery",
+      "name": "Three Bulls Tavern & Brewery",
+      "locations": [
+        {
+          "address": "4330 Bell Shoals Rd.",
+          "city": "Valrico",
+          "neighborhood": null,
+          "phone": "813-381-3853",
+          "state": "FL"
+        }
+      ],
+      "website": "https://threebullstavern.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "tidal-brewing-company",
+      "name": "Tidal Brewing Company",
+      "locations": [
+        {
+          "address": "14311 Spring Hill Dr.",
+          "city": "Spring Hill",
+          "neighborhood": null,
+          "phone": "352-701-1602",
+          "state": "FL"
+        }
+      ],
+      "website": "https://tidalbrewingfl.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "troubled-waters-brewing",
+      "name": "Troubled Waters Brewing",
+      "locations": [
+        {
+          "address": "670 Main St.",
+          "city": "Safety Harbor",
+          "neighborhood": null,
+          "phone": "727-221-9973",
+          "state": "FL"
+        }
+      ],
+      "website": "https://troubledwatersbeer.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "two-frogs-brewing-company",
+      "name": "Two Frogs Brewing Company",
+      "locations": [
+        {
+          "address": "151 E. Tarpon Ave.",
+          "city": "Tarpon Springs",
+          "neighborhood": null,
+          "phone": "727-940-6077",
+          "state": "FL"
+        }
+      ],
+      "website": null,
+      "facebook": "https://www.facebook.com/twofrogsbrewing",
+      "email": null,
+      "description": null,
+      "notes": "Tarpon Springs' latest brewery.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "ulele-spring-brewery",
+      "name": "Ulele Spring Brewery",
+      "locations": [
+        {
+          "address": "1810 N Highland Ave.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-999-4952",
+          "state": "FL"
+        }
+      ],
+      "website": "https://ulele.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "unrefined-brewing",
+      "name": "Unrefined Brewing",
+      "locations": [
+        {
+          "address": "312 E Tarpon Ave.",
+          "city": "Tarpon Springs",
+          "neighborhood": null,
+          "phone": "727-940-4822",
+          "state": "FL"
+        }
+      ],
+      "website": "https://unrefinedbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "voodoo-brewing",
+      "name": "Voodoo Brewing",
+      "locations": [
+        {
+          "address": "220 4th St. N.",
+          "city": "St. Petersburg",
+          "neighborhood": null,
+          "phone": "727-273-8014",
+          "state": "FL"
+        }
+      ],
+      "website": "https://saintpetersburg.voodoobrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "welton-brewing-co",
+      "name": "Welton Brewing Co.",
+      "locations": [
+        {
+          "address": "8098 66th St. N",
+          "city": "Pinellas Park",
+          "neighborhood": null,
+          "phone": "813-820-0050",
+          "state": "FL"
+        }
+      ],
+      "website": "https://thebrewcraftery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Land O' Lakes brewery closed end of 2022. Source's note on the Pinellas Park opening (slated Dec 2023) is stale; verify status.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "the-wild-rover-brewery",
+      "name": "The Wild Rover Brewery",
+      "locations": [
+        {
+          "address": "13921 Lynmar Blvd.",
+          "city": "Tampa",
+          "neighborhood": "Westchase",
+          "phone": "813-475-5995",
+          "state": "FL"
+        }
+      ],
+      "website": "https://thewildroverbrewery.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "Started as an English pub in Odessa; now a larger production facility in Westchase.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "woodwright-brewing-company",
+      "name": "Woodwright Brewing Company",
+      "locations": [
+        {
+          "address": "985 Douglas Ave.",
+          "city": "Dunedin",
+          "neighborhood": null,
+          "phone": "727-238-8717",
+          "state": "FL"
+        }
+      ],
+      "website": "https://woodwrightbrewing.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "woven-water-brewing-co",
+      "name": "Woven Water Brewing Co.",
+      "locations": [
+        {
+          "address": "456 W Columbus Dr.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-443-9463",
+          "state": "FL"
+        }
+      ],
+      "website": "https://wovenwaterbrew.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "wulfaven-brewing-co",
+      "name": "Wulfaven Brewing Co.",
+      "locations": [
+        {
+          "address": "10828 Perez Dr.",
+          "city": "Tampa",
+          "neighborhood": "Carrollwood",
+          "phone": "813-374-8226",
+          "state": "FL"
+        }
+      ],
+      "website": "https://wulfaven.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "New Carrollwood brewery.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "yuengling-brewing-co",
+      "name": "Yuengling Brewing Co.",
+      "locations": [
+        {
+          "address": "11109 N 30th St.",
+          "city": "Tampa",
+          "neighborhood": null,
+          "phone": "813-972-8529",
+          "state": "FL"
+        }
+      ],
+      "website": "https://yuengling.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": "One of two U.S. Yuengling destinations; has a recently opened Draft Haus & Kitchen.",
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    },
+    {
+      "id": "zephyrhills-brewing-company",
+      "name": "Zephyrhills Brewing Company",
+      "locations": [
+        {
+          "address": "38530 5th Ave.",
+          "city": "Zephyrhills",
+          "neighborhood": null,
+          "phone": "813-715-2683",
+          "state": "FL"
+        }
+      ],
+      "website": "https://zbcbeer.com",
+      "facebook": null,
+      "email": null,
+      "description": null,
+      "notes": null,
+      "status": "open",
+      "tags": [],
+      "visited": false,
+      "visits": [],
+      "rating": null,
+      "favorite": false,
+      "want_to_visit": false
+    }
+  ]
+}
