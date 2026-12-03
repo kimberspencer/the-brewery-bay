@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Brewery Bay</title>
+  <meta name="description" content="The Brewery Bay is your handy compass for navigating the bevy of breweries that call the Tampa Bay area home.">
+  <meta property="og:title" content="The Brewery Bay">
+  <meta property="og:description" content="The Brewery Bay is your handy compass for navigating the bevy of breweries that call the Tampa Bay area home.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#8cbeb2">
+  <link rel="icon" href="assets/img/pin.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Pacifico&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#breweries">Skip to the brewery list</a>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="./" aria-label="The Brewery Bay, home">
+        <img src="assets/img/pin.svg" alt="" width="28" height="38">
+        <span class="logo-the">The</span><span class="logo-brewery">Brewery</span><span class="logo-bay">Bay</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="contact.html">Contact</a>
+        <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-bar">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5l5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <span class="visually-hidden">Search breweries</span>
+        </button>
+      </nav>
+    </div>
+    <div class="search-bar" id="search-bar" hidden>
+      <div class="inner">
+        <label class="visually-hidden" for="search">Search breweries</label>
+        <input id="search" type="search" placeholder="Search Breweries..." autocomplete="off">
+      </div>
+    </div>
+  </header>
+
+  <div class="tagline-bar">
+    <div class="inner">
+      <p class="tagline">Tampa Bay's Brewery Guide</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="map-wrap" aria-label="Map">
+      <div id="map" class="map" role="region" aria-label="Map of Tampa Bay breweries"></div>
+
+      <aside class="map-overlay" id="map-overlay">
+        <header>
+          <h2>The Breweries of Tampa Bay</h2>
+          <button class="close" type="button" aria-label="Close this panel">&times;</button>
+        </header>
+        <div class="overlay-body">
+          <p class="lede">The Brewery Bay is your handy compass for navigating the bevy of breweries that call the Tampa Bay area home.</p>
+          <p class="map-status" id="map-status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="filters" role="group" aria-label="Filter breweries by amenity" id="filters"></div>
+
+    <div class="inner">
+      <p class="list-status" id="list-status" role="status" aria-live="polite"></p>
+      <section class="breweries" id="breweries" aria-label="Breweries, A to Z">
+        <noscript><p class="empty">The brewery list needs JavaScript to load.</p></noscript>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-copy">
+      <p>Originally built by Big Sea, because we love local beer. Rebuilt in 2026.</p>
+      <p class="footer-count" id="footer-count">Breweries: <strong>&hellip;</strong></p>
+      <p class="footer-extra" id="footer-extra"></p>
+      <p class="footer-source" id="footer-source"></p>
+    </div>
+    <div class="footer-contact">
+      <p><a href="contact.html">Are we forgetting something?</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

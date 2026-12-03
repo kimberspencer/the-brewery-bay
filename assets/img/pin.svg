@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 44" role="img" aria-label="The Brewery Bay">
+  <path d="M16 1C7.7 1 1 7.6 1 15.8 1 27 16 43 16 43s15-16 15-27.2C31 7.6 24.3 1 16 1z" fill="#f9f7e7"/>
+  <path d="M10 9h12l-1.6 14.5a1.5 1.5 0 0 1-1.5 1.3h-5.8a1.5 1.5 0 0 1-1.5-1.3z" fill="#8cbeb2"/>
+  <path d="M10.6 13h10.8" stroke="#f9f7e7" stroke-width="1.6"/>
+</svg>

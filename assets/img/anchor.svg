@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Brewery placeholder">
+  <circle cx="60" cy="60" r="60" fill="#8cbeb2"/>
+  <circle cx="60" cy="60" r="47" fill="none" stroke="#efe8b2" stroke-width="5"/>
+  <g fill="none" stroke="#f9f7e7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="32" r="7"/>
+    <path d="M60 39v52"/>
+    <path d="M46 52h28"/>
+    <path d="M33 70c2 13 13 21 27 21s25-8 27-21"/>
+    <path d="M27 76l6-7 7 6"/>
+    <path d="M93 76l-6-7-7 6"/>
+  </g>
+</svg>

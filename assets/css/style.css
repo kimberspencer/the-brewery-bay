@@ -1,0 +1,410 @@
+/* The Brewery Bay, 2026 rebuild.
+   Palette sampled from the 2017 screenshots: teal, cream, coral, plum. */
+
+:root {
+  --teal: #8cbeb2;
+  --teal-light: #add0c8;
+  --teal-dark: #4d8b7c;      /* darker teal for small text on cream (contrast) */
+  --cream: #f9f7e7;
+  --cream-ring: #efe8b2;
+  --coral: #ee5a4b;
+  --coral-dark: #c8402f;     /* coral for text on cream (contrast) */
+  --plum: #4f4046;
+  --ink: #3b3437;
+  --white: #fff;
+
+  --font-sans: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Noto Serif", Georgia, serif;
+  --font-script: "Pacifico", cursive;
+
+  --max: 960px;
+  --gutter: 16px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--coral-dark); }
+
+.inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--gutter);
+  top: -100px;
+  background: var(--plum);
+  color: var(--white);
+  padding: .5rem 1rem;
+  z-index: 2000;
+}
+.skip-link:focus { top: var(--gutter); }
+
+:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; }
+
+/* ---------- Header ---------- */
+
+.site-header { background: var(--teal); }
+
+.site-header > .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 72px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.logo img { width: 28px; height: 38px; margin-right: .3rem; }
+.logo-brewery {
+  font-family: var(--font-script);
+  text-transform: none;
+  font-size: 1.85rem;
+  letter-spacing: 0;
+  line-height: 1;
+  margin: 0 .2rem;
+  position: relative;
+  top: -.12em;
+}
+
+.site-nav { display: flex; gap: .5rem; }
+.site-nav a,
+.site-nav button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  background: var(--teal-light);
+  color: var(--plum);
+  font-family: var(--font-sans);
+  font-size: .9rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: .04em;
+  cursor: pointer;
+}
+.site-nav a:hover { background: var(--cream); }
+.site-nav .search-toggle { background: var(--white); color: var(--coral); min-width: 44px; padding: 0 .9rem; }
+.site-nav .search-toggle[aria-expanded="true"] { background: var(--coral); color: var(--white); }
+
+.search-bar { background: var(--plum); padding: .75rem 0; }
+.search-bar input {
+  width: 100%;
+  border: 0;
+  padding: .7rem .9rem;
+  font: 1rem var(--font-sans);
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.tagline-bar { background: var(--teal-light); }
+.tagline {
+  margin: 0;
+  padding: .55rem 0;
+  text-align: right;
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: .85rem;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  text-shadow: 0 0 1px rgba(79, 64, 70, .35);
+}
+
+/* ---------- Map ---------- */
+
+.map-wrap { position: relative; background: var(--white); }
+
+.map {
+  height: 340px;
+  width: 100%;
+  background: #e9eee9;
+}
+
+.map-overlay {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: min(360px, calc(100% - 32px));
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(79, 64, 70, .18);
+  z-index: 500;
+}
+.map-overlay[hidden] { display: none; }
+.map-overlay header {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  background: var(--coral);
+  color: var(--white);
+}
+.map-overlay h2 {
+  margin: 0;
+  padding: .55rem .75rem;
+  font: 400 1.05rem var(--font-sans);
+}
+.map-overlay .close {
+  border: 0;
+  background: #c8402f;
+  color: var(--white);
+  font-size: 1.5rem;
+  line-height: 1;
+  min-width: 44px;
+  cursor: pointer;
+}
+.overlay-body { padding: .75rem .9rem .9rem; font-size: .92rem; }
+.overlay-body .lede { margin: 0 0 .6rem; font-weight: 700; }
+.map-status {
+  margin: 0;
+  padding-top: .6rem;
+  border-top: 1px solid var(--teal-light);
+  font-family: var(--font-sans);
+  font-size: .8rem;
+  color: var(--teal-dark);
+}
+
+.brewery-pin { background: none; border: 0; }
+
+/* ---------- Filter buttons ---------- */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 1.5rem var(--gutter) .5rem;
+}
+.filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  padding: .5rem .9rem;
+  border: 0;
+  background: var(--coral);
+  color: var(--white);
+  font: 500 .95rem var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  cursor: pointer;
+}
+.filters button:hover { background: var(--coral-dark); }
+.filters button .plus { font-weight: 600; transition: transform .15s; }
+.filters button[aria-pressed="true"] { background: var(--plum); }
+.filters button[aria-pressed="true"] .plus { transform: rotate(45deg); }
+
+.list-status {
+  margin: .5rem 0 0;
+  min-height: 1.6em;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: .85rem;
+  color: var(--teal-dark);
+}
+
+/* ---------- Brewery list ---------- */
+
+.breweries { padding: 1rem 0 3rem; }
+
+.brewery {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  gap: 2rem;
+  padding: 1.5rem 0;
+  border-bottom: 2px solid var(--teal);
+}
+.brewery:last-child { border-bottom: 0; }
+
+.thumb {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  border: 6px solid var(--teal);
+  overflow: hidden;
+  background: var(--teal);
+}
+.thumb img { width: 100%; height: 100%; }
+.brewery.is-coming-soon .thumb { border-color: var(--coral); }
+.brewery.is-unverified .thumb { border-color: var(--plum); border-style: dashed; }
+.brewery.is-unverified .thumb img { opacity: .75; }
+
+.brewery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+}
+.brewery h3 {
+  margin: 0;
+  color: var(--coral);
+  font: 400 1.65rem/1.25 var(--font-sans);
+}
+.badges { display: flex; flex-wrap: wrap; gap: .4rem; }
+.badge {
+  display: inline-block;
+  padding: .3rem .8rem;
+  font: 500 .75rem var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--white);
+  background: var(--coral);
+  white-space: nowrap;
+}
+.badge.unverified { background: var(--plum); }
+.badge.possibly-closed { background: var(--white); color: var(--plum); box-shadow: inset 0 0 0 2px var(--plum); }
+
+.addresses { margin: .5rem 0 .3rem; padding: 0; list-style: none; }
+.addresses li {
+  color: var(--teal-dark);
+  font: 500 .8rem/1.6 var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.desc { margin: .3rem 0; }
+.from-2017 {
+  margin: .3rem 0;
+  color: var(--ink);
+}
+.from-2017 .src {
+  display: inline-block;
+  margin-right: .4rem;
+  padding: 0 .4rem;
+  background: var(--teal-light);
+  color: var(--plum);
+  font: 600 .68rem/1.7 var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  vertical-align: .15em;
+}
+.note { margin: .3rem 0; font-size: .9rem; font-style: italic; color: #5f5458; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin: .9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.actions a,
+.actions span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--teal);
+  color: var(--white);
+}
+.actions a:hover { background: var(--teal-dark); }
+.actions svg { width: 20px; height: 20px; }
+.actions .amenity { background: var(--cream); color: var(--teal-dark); box-shadow: inset 0 0 0 2px var(--teal); }
+
+.empty {
+  padding: 2rem 0;
+  text-align: center;
+  font-family: var(--font-sans);
+  color: var(--plum);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 1.75rem max(var(--gutter), calc((100% - 1200px) / 2));
+  background: var(--plum);
+  color: var(--cream);
+  font-family: var(--font-sans);
+  font-size: .9rem;
+}
+.site-footer p { margin: 0 0 .4rem; }
+.site-footer a { color: var(--cream); }
+.footer-contact { text-align: right; }
+.footer-extra, .footer-source { font-size: .8rem; opacity: .85; }
+
+/* ---------- Contact page ---------- */
+
+.page { padding: 3rem 0 4rem; }
+.page .inner { max-width: 760px; }
+.page h1 {
+  margin: 0 0 1.5rem;
+  font: 500 2.4rem/1.2 var(--font-sans);
+  color: var(--ink);
+}
+.page p { font-size: 1.05rem; line-height: 1.75; }
+.page .disclaimer { font-weight: 700; font-style: italic; }
+.page .cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem 1.2rem;
+  background: var(--coral);
+  color: var(--white);
+  font: 500 .95rem var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  text-decoration: none;
+}
+.page .cta:hover { background: var(--coral-dark); }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+  .logo { font-size: 1.1rem; }
+  .logo-brewery { font-size: 1.35rem; }
+  .logo img { width: 22px; height: 30px; }
+  .site-nav a { padding: 0 .7rem; font-size: .8rem; }
+  .tagline { text-align: center; }
+  .map { height: 260px; }
+  .map-overlay { position: static; width: auto; box-shadow: none; }
+  .brewery { grid-template-columns: 72px 1fr; gap: 1rem; }
+  .thumb { width: 72px; height: 72px; border-width: 4px; }
+  .brewery h3 { font-size: 1.3rem; }
+  .filters button { font-size: .8rem; padding: .4rem .7rem; }
+  .footer-contact { text-align: left; }
+  .page h1 { font-size: 1.9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
